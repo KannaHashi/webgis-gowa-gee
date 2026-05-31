@@ -1,0 +1,4 @@
+txt
+earthengine-api
+flask
+gunicorn
